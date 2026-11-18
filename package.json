@@ -1,0 +1,2 @@
+{ "name": "whatsapp-safe-send", "version": "1.0.0", "type": "module", "license": "MIT",
+  "scripts": { "test": "node --test test/safe-send.test.mjs" } }
