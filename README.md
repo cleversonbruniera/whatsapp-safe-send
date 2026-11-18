@@ -42,4 +42,4 @@ Every message passes these gates, in order. Each stop is recorded with a reason.
 
 This is an engineering pattern, not legal advice. Messaging rules (consent, templates, 24-hour windows, local telemarketing and privacy law) depend on your provider and jurisdiction. Get consent first, and follow your provider's policy.
 
-License: MIT.
+License: All rights reserved. Published to read and evaluate; see LICENSE.
